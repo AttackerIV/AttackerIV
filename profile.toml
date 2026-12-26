@@ -1,0 +1,21 @@
+[profile]
+handle = "AttackerIV"
+
+[[works]]
+slug = "glossa"
+name = "glossa"
+repo = "AttackerIV/glossa"
+url = "https://github.com/AttackerIV/glossa"
+summary = "A marginal gloss for reading: zero-config English-Chinese lookup and translation"
+language = "Rust"
+platforms = "Wayland / Windows"
+license = "MIT"
+version = "v0.2.2"
+
+[[works.icon_paths]]
+d = "M16.2 21.8C16.2 20.47 17.27 19.4 18.6 19.4H29.8V45.4H18.6C17.27 45.4 16.2 44.33 16.2 43.0V21.8Z"
+opacity = 1.0
+
+[[works.icon_paths]]
+d = "M33.2 19.4L45.6 15.5C46.78 15.13 48.0 16.01 48.0 17.25V40.5C48.0 41.42 47.42 42.24 46.55 42.54L33.2 45.4V19.4Z"
+opacity = 0.58

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 144" width="840" height="144" role="img" aria-label="glossa — A marginal gloss for reading: zero-config English-Chinese lookup and translation">
+  <title>glossa (AttackerIV/glossa)</title>
+  <rect x="0.5" y="0.5" width="839" height="143" rx="14" fill="#232136" stroke="#393552" stroke-width="1"/>
+  <rect x="28" y="34" width="76" height="76" rx="17" fill="#2A273F" stroke="#44415A" stroke-width="1.25"/>
+  <g transform="translate(28, 34) scale(1.1875)">
+    <path fill="#E0DEF4" d="M16.2 21.8C16.2 20.47 17.27 19.4 18.6 19.4H29.8V45.4H18.6C17.27 45.4 16.2 44.33 16.2 43.0V21.8Z"/>
+    <path fill="#C4A7E7" fill-opacity="0.72" d="M33.2 19.4L45.6 15.5C46.78 15.13 48.0 16.01 48.0 17.25V40.5C48.0 41.42 47.42 42.24 46.55 42.54L33.2 45.4V19.4Z"/>
+  </g>
+  <text x="126" y="44" fill="#E0DEF4" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="23" font-weight="600" letter-spacing="0.015em">glossa</text>
+  <text x="792" y="41" text-anchor="end" fill="#908CAA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.01em">AttackerIV/glossa</text>
+  <path d="M799.5 40.5 L807 33 M801.5 33 H807 V38.5" fill="none" stroke="#908CAA" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="126" y="71" fill="#E0DEF4" fill-opacity="0.86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400">A marginal gloss for reading: zero-config English-Chinese lookup and translation</text>
+  <line x1="126" y1="90" x2="808" y2="90" stroke="#393552" stroke-width="0.85" stroke-opacity="0.72"/>
+  <circle cx="130" cy="108" r="3.5" fill="#EA9A97"/>
+  <text x="141" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12"><tspan fill="#E0DEF4" fill-opacity="0.84">Rust</tspan><tspan dx="9" fill="#6E6A86">·</tspan><tspan dx="9" fill="#908CAA">Wayland / Windows</tspan><tspan dx="9" fill="#6E6A86">·</tspan><tspan dx="9" fill="#908CAA">MIT</tspan></text>
+  <rect x="741" y="97.5" width="67" height="21" rx="6" fill="#393552" stroke="#44415A" stroke-width="0.9"/>
+  <text x="774.5" y="112" text-anchor="middle" fill="#9CCFD8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500">v0.2.2</text>
+</svg>

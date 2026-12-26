@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 100" width="840" height="100" role="img" aria-label="AttackerIV">
+  <title>AttackerIV</title>
+  <defs>
+    <linearGradient id="ink-base-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9893A5" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#9893A5" stop-opacity="0.52"/>
+      <stop offset="82%" stop-color="#9893A5" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#9893A5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink-pulse-l-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56949F" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#907AA9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#907AA9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink-pulse-r-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#907AA9" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#907AA9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#56949F" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ink-clip-l-light"><rect x="110" y="75" width="304" height="10"/></clipPath>
+    <clipPath id="ink-clip-r-light"><rect x="426" y="75" width="304" height="10"/></clipPath>
+  </defs>
+  <style>
+    @keyframes ink-glide-l {
+      0%, 10% { transform: translateX(0px); opacity: 0; }
+      24% { opacity: 0.92; }
+      72% { opacity: 0.35; }
+      88%, 100% { transform: translateX(-230px); opacity: 0; }
+    }
+    @keyframes ink-glide-r {
+      0%, 10% { transform: translateX(0px); opacity: 0; }
+      24% { opacity: 0.92; }
+      72% { opacity: 0.35; }
+      88%, 100% { transform: translateX(230px); opacity: 0; }
+    }
+    @keyframes ink-bead-breath {
+      0%, 100% { opacity: 0.65; transform: scale(0.92); }
+      20% { opacity: 1; transform: scale(1.18); }
+      45% { opacity: 0.72; transform: scale(1); }
+    }
+    .ink-pulse-l { animation: ink-glide-l 8.5s cubic-bezier(0.25, 0.1, 0.25, 1) infinite; }
+    .ink-pulse-r { animation: ink-glide-r 8.5s cubic-bezier(0.25, 0.1, 0.25, 1) infinite; }
+    .ink-bead { transform-origin: 0px 0px; animation: ink-bead-breath 8.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ink-pulse-l, .ink-pulse-r, .ink-bead { animation: none; transform: none; }
+      .ink-pulse-l, .ink-pulse-r { opacity: 0; }
+      .ink-bead { opacity: 0.8; }
+    }
+  </style>
+  <text x="420" y="50" text-anchor="middle" fill="#575279" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="40" font-weight="400" letter-spacing="0.06em">AttackerIV</text>
+  <rect x="110" y="79.5" width="620" height="1" fill="url(#ink-base-light)"/>
+  <g clip-path="url(#ink-clip-l-light)">
+    <rect class="ink-pulse-l" x="342" y="79" width="72" height="2" rx="1" fill="url(#ink-pulse-l-light)"/>
+  </g>
+  <g clip-path="url(#ink-clip-r-light)">
+    <rect class="ink-pulse-r" x="426" y="79" width="72" height="2" rx="1" fill="url(#ink-pulse-r-light)"/>
+  </g>
+  <g transform="translate(420, 80)">
+    <circle class="ink-bead" cx="0" cy="0" r="2.6" fill="#907AA9"/>
+  </g>
+</svg>
